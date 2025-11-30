@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green JS Tasks</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Yalung Lab Activity 2</h1>
+
+    <!-- Task 1 -->
+    <section>
+        <h2>Task 1: Reverse Name & Calculate Age</h2>
+        <input type="text" id="userFullName" placeholder="Enter full name">
+        <input type="number" id="userBirthYear" placeholder="Enter birth year">
+        <button onclick="runTask1()">Submit</button>
+        <div id="task1Result" class="output"></div>
+    </section>
+
+    <!-- Task 2 -->
+    <section>
+        <h2>Task 2: Palindrome Checker</h2>
+        <input type="text" id="userWord" placeholder="Enter a word" oninput="this.value = this.value.replace(/[^a-zA-Z]/g,'')">
+        <button onclick="runTask2()">Check</button>
+        <div id="task2Result" class="output"></div>
+    </section>
+
+    <!-- Task 3 -->
+    <section>
+        <h2>Task 3: Odd/Even Checker</h2>
+        <input type="text" id="userNumberInput" placeholder="Enter a number">
+        <button onclick="runTask3()">Check</button>
+        <div id="task3Result" class="output"></div>
+    </section>
+
+    <!-- Task 4 -->
+    <section>
+        <h2>Task 4: Multiplication Table & Factorials</h2>
+        <input type="number" id="userTableNumber" placeholder="Enter a number">
+        <button onclick="runTask4()">Generate</button>
+        <div id="task4Result" class="output"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
